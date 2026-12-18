@@ -1,5 +1,7 @@
 # Starfall Courier
 
+[![Python CI](https://github.com/alireza2099/starfall-courier/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/alireza2099/starfall-courier/actions/workflows/ci.yml)
+
 A small 2D arcade game written in Python with Tkinter, designed as a university programming practice project.
 
 ## Overview
